@@ -1,12 +1,14 @@
 
 import { defineConfig } from "vite";
 import { VitePWA } from "vite-plugin-pwa";
+import marcaAutoral from "./ferramentas/marca-autoral.mjs";
 
 export default defineConfig({
   /* caminhos relativos: o app funciona em https://usuario.github.io/praesto-summ/ ou em qualquer outra pasta */
   base: "./",
   build: { target: "es2020" },
   plugins: [
+    marcaAutoral({ app: "Shadowboxing", id: 0x7fc8feaa }),
     VitePWA({
       /* o manifest e os ícones ficam em public/, iguais aos da versão anterior */
       manifest: false,
