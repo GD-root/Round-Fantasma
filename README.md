@@ -63,3 +63,7 @@ A cada envio para a `main`, o fluxo `.github/workflows/publicar.yml` roda os tes
 - **iPhone (Safari):** *Compartilhar* › *Adicionar à Tela de Início*.
 
 Depois de aberto uma vez, o app funciona sem internet. O progresso de quem já usava o app continua salvo.
+
+## Direitos
+
+© 2026 GD-root. Todos os direitos reservados. Veja o arquivo [LICENSE](LICENSE): o código está visível, mas não é livre para copiar, republicar ou usar comercialmente.

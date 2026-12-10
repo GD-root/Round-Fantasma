@@ -92,7 +92,8 @@ function renderHoje(){
   </section>
   ${levelUpBanner()}
   <div class="weekstrip" role="list">${Array.from({length:7},(_,i)=>{const m=wst+i,dd=DAY(LV(),m);return `<button type="button" role="listitem" class="wd${dd.rec?" rec":""}${done()[m]?" done":""}${m===cur?" cur":""}${m===n&&n!==cur?" sel":""}" data-n="${m}" aria-label="Dia ${m}: ${esc(dd.name)}${done()[m]?" (feito)":""}">${adversarioSVG(m,done()[m]?"feito":m===cur?"hoje":"falta")}<small>${m===cur?"Hoje":"Dia "+m}</small></button>`}).join("")}</div>
-  ${dayDetail(d)}`;
+  ${dayDetail(d)}
+  <p class="direitos">© 2026 GD-root · Todos os direitos reservados</p>`;
   host.querySelectorAll(".wd").forEach(b=>b.onclick=()=>{const m=+b.dataset.n;selHoje=m===cur?null:m;renderHoje()});
   $("hStart").onclick=()=>start(d);
   $("hMark").onclick=()=>{toggleDone(d);};
